@@ -1,5 +1,5 @@
-const V = 'yw-main-Y5OVHY42.js-1795980661458';
-const SHELL = ["./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./index.html","./main-AJ6V2G55.css","./main-Y5OVHY42.js","./manifest.webmanifest"];
+const V = 'yw-main-S7M4COC7.js-1795981014505';
+const SHELL = ["./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./index.html","./main-PHCE3UOU.css","./main-S7M4COC7.js","./manifest.webmanifest"];
 self.addEventListener('install', (e) => {
     self.skipWaiting();
     e.waitUntil(caches.open(V).then((c) => c.addAll(SHELL)));
